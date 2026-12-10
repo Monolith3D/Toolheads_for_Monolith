@@ -1,6 +1,15 @@
-# Toolheads for Monolith
+<h1 align="center">Toolheads for Monolith</h1>
 
-Belt clamps, alignment helpers, and design guidance for adapting toolheads to the Monolith Gantry.
+<p align="center">Belt clamps, alignment helpers, and design guidance for adapting toolheads to the Monolith Gantry.</p>
+
+<p align="center">
+  <a href="#compatible-toolheads"><strong>Compatible Toolheads</strong></a> ·
+  <a href="Monolith_Belt_Clamp/">Belt Clamps</a> ·
+  <a href="Belt_Alignment_Helpers/">Alignment Helpers</a> ·
+  <a href="Design_Guidelines/">Design Guidelines</a> ·
+  <a href="UserMods/#existing-user-mods">UserMods</a> ·
+  <a href="https://discord.gg/monolith3d">Discord</a>
+</p>
 
 ## Compatible toolheads
 
@@ -27,7 +36,7 @@ Each project provides its own files, build instructions, updates, and support.
 
 ## Belt clamps
 
-The [Monolith belt clamp](Monolith_Belt_Clamp/) is a reference design for belt retention and easier adaptation to Monolith's belt path, available in milled and SLM variants.
+The **[Monolith belt clamp](Monolith_Belt_Clamp/)** is a reference design for belt retention and easier adaptation to Monolith's belt path, available in milled and SLM variants.
 
 ### LDO milled belt clamp vendors
 
@@ -43,26 +52,23 @@ The [Monolith belt clamp](Monolith_Belt_Clamp/) is a reference design for belt r
 
 ## Belt alignment helpers
 
-[Printable helpers](Belt_Alignment_Helpers/) and installation instructions for checking vertical belt spacing at the toolhead.
+**[Printable helpers](Belt_Alignment_Helpers/)** and installation instructions for checking vertical belt spacing at the toolhead.
 
 ## Design guidelines
 
-[Design guidelines](Design_Guidelines/) and integration CAD for adapting toolheads to Monolith.
+**[Design guidelines](Design_Guidelines/)** and integration CAD for adapting toolheads to Monolith.
 
 ## User Mods
 
-Community-made additions and adaptations to help toolheads work with the Monolith Gantry.
-Geometry and designs from other projects, including their derivatives, remain subject to their original licenses.
+Community-made additions and adaptations to help toolheads work with the Monolith Gantry. Geometry and designs from other projects, including their derivatives, remain subject to their original licenses.
 
-[Existing User Mods](UserMods/#existing-user-mods)
+- **[Existing User Mods](UserMods/#existing-user-mods)**
 
-## Support
+## Community and support
 
-> [!NOTE]
-> **If you have questions or want to stay more up-to-date with Monolith, consider joining the dedicated Discord server.**
->
-> [![Join the Discord](https://discord.com/api/guilds/1227971059764953230/widget.png?style=banner3)](https://discord.gg/monolith3d)
->
-> **If you would like to see more of this and other projects in the future, consider supporting Monolith on Patreon.**
->
-> [![Support Monolith on Patreon](https://github.com/Monolith3D/MISC/blob/main/Common_repo_files/patreon_short_button_white.png)](https://www.patreon.com/monolith3d)
+If you have questions or want to stay up to date with Monolith, join the Discord server. If you would like to see more of this and other projects in the future, consider supporting Monolith on Patreon.
+
+<p align="center">
+  <a href="https://discord.gg/monolith3d"><img src="https://discord.com/api/guilds/1227971059764953230/widget.png?style=banner3" alt="Join the Discord" width="320" height="140"></a>
+  <a href="https://www.patreon.com/monolith3d"><img src="https://raw.githubusercontent.com/Monolith3D/MISC/main/Common_repo_files/patreon_short_button_white.png" alt="Support Monolith on Patreon" width="320" height="140"></a>
+</p>
