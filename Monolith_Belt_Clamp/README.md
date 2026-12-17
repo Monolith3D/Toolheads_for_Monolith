@@ -18,7 +18,7 @@ The belt path runs one belt thickness from the MGN12H carriage, leaving room for
 
 ## Variants
 
-Both versions have the same fit and function and are interchangeable in existing toolhead designs. Prefer milled when getting a new clamp, but there's no reason to replace an SLM clap that already works well.
+Both versions have the same fit and function and are interchangeable in existing toolhead designs. Prefer milled when getting a new clamp, but there's no reason to replace an SLM clamp that already works well.
 
 - [Milled](Milled/): Improved version with more consistent manufacturing. Recommended over SLM.
 - [SLM](SLM/): Quality varies by supplier and batch, and the geometry makes manufacturing defects difficult to correct through post-processing.
