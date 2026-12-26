@@ -38,17 +38,7 @@ Each project provides its own files, build instructions, updates, and support.
 
 The **[Monolith belt clamp](Monolith_Belt_Clamp/)** is a reference design for belt retention and easier adaptation to Monolith's belt path, available in milled and SLM variants.
 
-### LDO milled belt clamp vendors
-
-- [West3D](https://west3d.com/products/monolith-cnc-belt-clamp-by-ldo-motors) (US)
-- [MyRigs](https://myrigs3d.com/fr/products/ldo-monolith-cnc-belt-clamp) (EU)
-- [Zen3D](https://shop.zen3d.eu/monolith-cnc-belt-clamp) (EU)
-
-### SLM belt clamp vendors
-
-- [DK Supply](https://diodekingsupply.com/products/monolith-slm-belt-clip) (US)
-- [3DKATTEN](https://3dkatten.se/products/monolith-slm-belt-clamp) (EU)
-- [Pjotr3DShop](https://pjotr3dshop.com/products/monolith-slm-belt-clamp-aluminium) (EU)
+### [Where to buy →](https://monolith3d.xyz/#belt-clamp)
 
 ## Belt alignment helpers
 

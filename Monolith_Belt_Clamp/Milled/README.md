@@ -6,11 +6,7 @@ The milled belt clamp, co-developed with **@dderg**.
 
 [STEP file](CAD/Monolith_Milled_Belt_Clamp.step)
 
-## LDO milled belt clamp vendors
-
-- [West3D](https://west3d.com/products/monolith-cnc-belt-clamp-by-ldo-motors) (US)
-- [MyRigs](https://myrigs3d.com/fr/products/ldo-monolith-cnc-belt-clamp) (EU)
-- [Zen3D](https://shop.zen3d.eu/monolith-cnc-belt-clamp) (EU)
+## [Where to buy →](https://monolith3d.xyz/#belt-clamp)
 
 The LDO version is black-anodized aluminum.
 
