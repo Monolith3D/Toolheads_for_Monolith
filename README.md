@@ -24,6 +24,7 @@ Each project provides its own files, build instructions, updates, and support. T
 - [DK's Monolith Toolhead](https://github.com/Kizime123/DKs-Monolith-Toolhead)
 - [DownDraft](https://github.com/VoronDesign/voron-downdraft) (CNC Xol-Carriage v2, Monolith version)
 - [Dreadnaught Toolhead](https://github.com/Thescarecow/Dreadnaught-Toolhead)
+- [El Fuego Toolhead](https://github.com/KhaymKhaym/El-Fuego-Toolhead) (Monolith belt clamp)
 - [FiberStream Toolhead](https://www.printables.com/model/1219174-fiberstream-toolhead)
 - [Gustav Railway Toolhead](https://github.com/RCI-Nicket/Gustav-Railway-Toolhead)
 - [Microwaved Bowden Toolhead](https://github.com/micreathonn/Microwaved-Bowden-Toolhead) (Monolith belt clamp)
